@@ -3,6 +3,10 @@ Dashboard de Vendas – Xbox Game Pass
 
 Este projeto apresenta um dashboard analítico desenvolvido em Excel para análise das vendas e assinaturas do Xbox Game Pass. O objetivo é demonstrar como dashboards podem transformar dados brutos em insights estratégicos, utilizando recursos nativos do Excel como tabelas dinâmicas, métricas calculadas e formatação visual.
 
+![print](https://github.com/user-attachments/assets/0607fafd-100e-47a1-9c07-317d185cab3a)
+
+
+
 Objetivo do Projeto
 
 Oferecer uma visão clara e intuitiva sobre:
